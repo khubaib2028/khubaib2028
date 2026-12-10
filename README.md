@@ -18,6 +18,9 @@ Building intelligent applications and exploring the world of Artificial Intellig
 <a href="https://leetcode.com/u/khubaib_alam/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
+<a href="https://codolio.com/profile/khubaib_alam">
+<img src="https://img.shields.io/badge/Codolio-Profile-2563EB?style=for-the-badge"/>
+</a>
 
 <br/><br/>
 
@@ -162,6 +165,7 @@ Always learning, always building, and always exploring new possibilities.
 
 <a href="https://www.linkedin.com/in/khubaib454">LinkedIn</a> •
 <a href="https://leetcode.com/u/khubaib_alam/">LeetCode</a> •
+<a href="https://codolio.com/profile/khubaib_alam">Codolio</a> •
 <a href="https://github.com/khubaib2028">GitHub</a>
 
 <br/>
