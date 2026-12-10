@@ -1,4 +1,5 @@
-&#x20;\<div align="center">
+
+<div align="center">
 
 # Khubaib Alam
 
@@ -6,23 +7,23 @@
 
 Building intelligent applications and exploring the world of Artificial Intelligence.
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/khubaib2028](https://github.com/khubaib2028)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/khubaib454](https://www.linkedin.com/in/khubaib454)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="[https://leetcode.com/u/khubaib_alam/](https://leetcode.com/u/khubaib_alam/)">
-\<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/khubaib2028">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/khubaib454">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/khubaib_alam/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Real+World+Projects;Solving+Problems+with+Java](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Real+World+Projects;Solving+Problems+with+Java)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Real+World+Projects;Solving+Problems+with+Java" />
 
-\</div>
+</div>
 
 ---
 
@@ -41,136 +42,134 @@ I'm a B.Tech student specializing in **Artificial Intelligence and Machine Learn
 
 ## 🛠️ Tech Stack & Tools
 
-\<div align="center">
+<div align="center">
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,java,c,html,css,js](https://skillicons.dev/icons?i=python,java,c,html,css,js)" />
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js" />
 
 ### AI / ML & Data Science
 
-\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+<img src="https://skillicons.dev/icons?i=python" />
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/NumPy-38BDF8?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-38BDF8?style=flat-square\&logo=numpy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Pandas-38BDF8?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-38BDF8?style=flat-square\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Scikit--Learn-38BDF8?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-38BDF8?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/NumPy-38BDF8?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-38BDF8?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-38BDF8?style=flat-square&logo=scikitlearn&logoColor=white"/>
 
 ### Backend & Database
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,sqlite](https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,sqlite)" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,sqlite" />
 
 ### Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
-\</div>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<h3>✈️ AeroMaint AI\</h3>
+<h3>✈️ AeroMaint AI</h3>
 
 Predictive maintenance and aircraft fleet intelligence using Machine Learning.
 
 **Focus:**
-
 - Failure prediction
 - Aircraft health monitoring
 - Digital Twin
 - Maintenance analytics
 
-\<a href="[https://github.com/khubaib2028/AeroMaint_AI](https://github.com/khubaib2028/AeroMaint_AI)">
-\<img src="[https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/khubaib2028/AeroMaint_AI">
+<img src="https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-\<h3>🚨 AapdaSetu\</h3>
+<h3>🚨 AapdaSetu</h3>
 
 AI-powered disaster reporting and emergency response support system.
 
 **Focus:**
-
 - Multimodal reporting
 - GPS location
 - Risk prioritization
 - Response dashboard
 
-\<a href="[https://github.com/khubaib2028/AapdaSetu](https://github.com/khubaib2028/AapdaSetu)">
-\<img src="[https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/khubaib2028/AapdaSetu">
+<img src="https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</td>
-\</tr>
-\<tr>
-\<td colspan="2">
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
-\<h3>💻 Data Structures & Algorithms\</h3>
+<h3>💻 Data Structures & Algorithms</h3>
 
 Java-based DSA practice, coding challenges and problem-solving solutions.
 
-\<a href="[https://github.com/khubaib2028/DSA](https://github.com/khubaib2028/DSA)"> \<img src="[https://img.shields.io/badge/Explore_Repository-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Repository-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/khubaib2028/DSA">
+<img src="https://img.shields.io/badge/Explore_Repository-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<!-- Automatically generated GitHub statistics -->
+### 📌 GitHub Statistics & Languages
 
-\<img width="90%" src="[https://raw.githubusercontent.com/khubaib2028/khubaib2028/main/profile/stats.svg](https://raw.githubusercontent.com/khubaib2028/khubaib2028/main/profile/stats.svg)" alt="GitHub Statistics"/>
+<img width="90%" src="https://raw.githubusercontent.com/khubaib2028/khubaib2028/main/profile/stats.svg" alt="GitHub Statistics and Language Distribution"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<!-- GitHub Streak -->
+### 🔥 GitHub Streak
 
-\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=khubaib2028&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://github-readme-streak-stats.herokuapp.com/?user=khubaib2028\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=khubaib2028&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<!-- GitHub Contribution Calendar -->
+<img width="95%" src="https://ghchart.rshah.org/2da44e/khubaib2028" alt="GitHub Contribution Graph"/>
 
-\<img width="95%" src="[https://ghchart.rshah.org/38BDF8/khubaib2028](https://ghchart.rshah.org/38BDF8/khubaib2028)" alt="GitHub Contribution Graph"/>
-
-\</div>
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+<div align="center">
 
 Always learning, always building, and always exploring new possibilities.
 
-\<a href="[https://www.linkedin.com/in/khubaib454](https://www.linkedin.com/in/khubaib454)">LinkedIn\</a> •
-\<a href="[https://leetcode.com/u/khubaib_alam/](https://leetcode.com/u/khubaib_alam/)">LeetCode\</a> •
-\<a href="[https://github.com/khubaib2028](https://github.com/khubaib2028)">GitHub\</a>
+<a href="https://www.linkedin.com/in/khubaib454">LinkedIn</a> •
+<a href="https://leetcode.com/u/khubaib_alam/">LeetCode</a> •
+<a href="https://github.com/khubaib2028">GitHub</a>
 
-\<br/>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=khubaib2028&label=PROFILE+VISITORS&color=38BDF8&style=flat-square](https://komarev.com/ghpvc/?username=khubaib2028\&label=PROFILE+VISITORS\&color=38BDF8\&style=flat-square)"/>
+<img src="https://komarev.com/ghpvc/?username=khubaib2028&label=PROFILE+VISITORS&color=38BDF8&style=flat-square"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Thanks for visiting my profile! 💙**
 
-\</div>
+</div>
