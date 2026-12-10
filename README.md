@@ -8,7 +8,7 @@
 Building intelligent applications and exploring the world of Artificial Intelligence.
 
 <br/>
-
+ 
 <a href="https://github.com/khubaib2028">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
