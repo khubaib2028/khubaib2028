@@ -23,5 +23,5 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         with:
           image-file: profile/stats.svg
-          colors: 38BDF8,FFFFFF,0D1117
+          colors: '#0D1117 #30363D #58A6FF #58A6FF #C9D1D9'
           commit-and-push: true
