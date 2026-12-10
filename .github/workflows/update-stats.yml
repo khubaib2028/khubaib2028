@@ -13,32 +13,15 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-    env:
-      GH_TOKEN: ${{ github.token }}
-
     steps:
-      # Step 1: Checkout repository
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Step 2: Generate GitHub Stats
       - name: Generate GitHub Stats
         uses: cicirello/user-statistician@v1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         with:
           image-file: profile/stats.svg
           colors: 38BDF8,FFFFFF,0D1117
-
-      # Step 3: Commit generated stats
-      - name: Commit generated stats
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile/stats.svg
-
-          if ! git diff --cached --quiet; then
-            git commit -m "Update GitHub statistics"
-            git push
-          else
-            echo "No changes to commit."
-          fi
+          commit-and-push: true
